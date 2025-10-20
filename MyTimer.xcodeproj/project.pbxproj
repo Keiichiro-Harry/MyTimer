@@ -1,0 +1,586 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8F97C5132EA6337D00D0B785 /* MyTimerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5122EA6337D00D0B785 /* MyTimerApp.swift */; };
+		8F97C5152EA6337D00D0B785 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5142EA6337D00D0B785 /* ContentView.swift */; };
+		8F97C5172EA6337F00D0B785 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8F97C5162EA6337F00D0B785 /* Assets.xcassets */; };
+		8F97C51A2EA6337F00D0B785 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8F97C5192EA6337F00D0B785 /* Preview Assets.xcassets */; };
+		8F97C5252EA6337F00D0B785 /* MyTimerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5242EA6337F00D0B785 /* MyTimerTests.swift */; };
+		8F97C52F2EA6337F00D0B785 /* MyTimerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C52E2EA6337F00D0B785 /* MyTimerUITests.swift */; };
+		8F97C5312EA6337F00D0B785 /* MyTimerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5302EA6337F00D0B785 /* MyTimerUITestsLaunchTests.swift */; };
+		8F97C53E2EA6402400D0B785 /* TimerSequenceItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C53D2EA6402400D0B785 /* TimerSequenceItem.swift */; };
+		8F97C5402EA6403A00D0B785 /* TimerEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C53F2EA6403A00D0B785 /* TimerEditView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8F97C5212EA6337F00D0B785 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8F97C5072EA6337D00D0B785 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8F97C50E2EA6337D00D0B785;
+			remoteInfo = MyTimer;
+		};
+		8F97C52B2EA6337F00D0B785 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8F97C5072EA6337D00D0B785 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8F97C50E2EA6337D00D0B785;
+			remoteInfo = MyTimer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		8F97C50F2EA6337D00D0B785 /* MyTimer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyTimer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8F97C5122EA6337D00D0B785 /* MyTimerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyTimerApp.swift; sourceTree = "<group>"; };
+		8F97C5142EA6337D00D0B785 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8F97C5162EA6337F00D0B785 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8F97C5192EA6337F00D0B785 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		8F97C51B2EA6337F00D0B785 /* MyTimer.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MyTimer.entitlements; sourceTree = "<group>"; };
+		8F97C5202EA6337F00D0B785 /* MyTimerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyTimerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8F97C5242EA6337F00D0B785 /* MyTimerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyTimerTests.swift; sourceTree = "<group>"; };
+		8F97C52A2EA6337F00D0B785 /* MyTimerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyTimerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8F97C52E2EA6337F00D0B785 /* MyTimerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyTimerUITests.swift; sourceTree = "<group>"; };
+		8F97C5302EA6337F00D0B785 /* MyTimerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyTimerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		8F97C53D2EA6402400D0B785 /* TimerSequenceItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerSequenceItem.swift; sourceTree = "<group>"; };
+		8F97C53F2EA6403A00D0B785 /* TimerEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerEditView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8F97C50C2EA6337D00D0B785 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8F97C51D2EA6337F00D0B785 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8F97C5272EA6337F00D0B785 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8F97C5062EA6337D00D0B785 = {
+			isa = PBXGroup;
+			children = (
+				8F97C5112EA6337D00D0B785 /* MyTimer */,
+				8F97C5232EA6337F00D0B785 /* MyTimerTests */,
+				8F97C52D2EA6337F00D0B785 /* MyTimerUITests */,
+				8F97C5102EA6337D00D0B785 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8F97C5102EA6337D00D0B785 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8F97C50F2EA6337D00D0B785 /* MyTimer.app */,
+				8F97C5202EA6337F00D0B785 /* MyTimerTests.xctest */,
+				8F97C52A2EA6337F00D0B785 /* MyTimerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8F97C5112EA6337D00D0B785 /* MyTimer */ = {
+			isa = PBXGroup;
+			children = (
+				8F97C5122EA6337D00D0B785 /* MyTimerApp.swift */,
+				8F97C5142EA6337D00D0B785 /* ContentView.swift */,
+				8F97C5162EA6337F00D0B785 /* Assets.xcassets */,
+				8F97C51B2EA6337F00D0B785 /* MyTimer.entitlements */,
+				8F97C5182EA6337F00D0B785 /* Preview Content */,
+				8F97C53D2EA6402400D0B785 /* TimerSequenceItem.swift */,
+				8F97C53F2EA6403A00D0B785 /* TimerEditView.swift */,
+			);
+			path = MyTimer;
+			sourceTree = "<group>";
+		};
+		8F97C5182EA6337F00D0B785 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				8F97C5192EA6337F00D0B785 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		8F97C5232EA6337F00D0B785 /* MyTimerTests */ = {
+			isa = PBXGroup;
+			children = (
+				8F97C5242EA6337F00D0B785 /* MyTimerTests.swift */,
+			);
+			path = MyTimerTests;
+			sourceTree = "<group>";
+		};
+		8F97C52D2EA6337F00D0B785 /* MyTimerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				8F97C52E2EA6337F00D0B785 /* MyTimerUITests.swift */,
+				8F97C5302EA6337F00D0B785 /* MyTimerUITestsLaunchTests.swift */,
+			);
+			path = MyTimerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8F97C50E2EA6337D00D0B785 /* MyTimer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8F97C5342EA6337F00D0B785 /* Build configuration list for PBXNativeTarget "MyTimer" */;
+			buildPhases = (
+				8F97C50B2EA6337D00D0B785 /* Sources */,
+				8F97C50C2EA6337D00D0B785 /* Frameworks */,
+				8F97C50D2EA6337D00D0B785 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MyTimer;
+			productName = MyTimer;
+			productReference = 8F97C50F2EA6337D00D0B785 /* MyTimer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8F97C51F2EA6337F00D0B785 /* MyTimerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8F97C5372EA6337F00D0B785 /* Build configuration list for PBXNativeTarget "MyTimerTests" */;
+			buildPhases = (
+				8F97C51C2EA6337F00D0B785 /* Sources */,
+				8F97C51D2EA6337F00D0B785 /* Frameworks */,
+				8F97C51E2EA6337F00D0B785 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8F97C5222EA6337F00D0B785 /* PBXTargetDependency */,
+			);
+			name = MyTimerTests;
+			productName = MyTimerTests;
+			productReference = 8F97C5202EA6337F00D0B785 /* MyTimerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8F97C5292EA6337F00D0B785 /* MyTimerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8F97C53A2EA6337F00D0B785 /* Build configuration list for PBXNativeTarget "MyTimerUITests" */;
+			buildPhases = (
+				8F97C5262EA6337F00D0B785 /* Sources */,
+				8F97C5272EA6337F00D0B785 /* Frameworks */,
+				8F97C5282EA6337F00D0B785 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8F97C52C2EA6337F00D0B785 /* PBXTargetDependency */,
+			);
+			name = MyTimerUITests;
+			productName = MyTimerUITests;
+			productReference = 8F97C52A2EA6337F00D0B785 /* MyTimerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8F97C5072EA6337D00D0B785 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					8F97C50E2EA6337D00D0B785 = {
+						CreatedOnToolsVersion = 15.3;
+					};
+					8F97C51F2EA6337F00D0B785 = {
+						CreatedOnToolsVersion = 15.3;
+						TestTargetID = 8F97C50E2EA6337D00D0B785;
+					};
+					8F97C5292EA6337F00D0B785 = {
+						CreatedOnToolsVersion = 15.3;
+						TestTargetID = 8F97C50E2EA6337D00D0B785;
+					};
+				};
+			};
+			buildConfigurationList = 8F97C50A2EA6337D00D0B785 /* Build configuration list for PBXProject "MyTimer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8F97C5062EA6337D00D0B785;
+			productRefGroup = 8F97C5102EA6337D00D0B785 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8F97C50E2EA6337D00D0B785 /* MyTimer */,
+				8F97C51F2EA6337F00D0B785 /* MyTimerTests */,
+				8F97C5292EA6337F00D0B785 /* MyTimerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8F97C50D2EA6337D00D0B785 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F97C51A2EA6337F00D0B785 /* Preview Assets.xcassets in Resources */,
+				8F97C5172EA6337F00D0B785 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8F97C51E2EA6337F00D0B785 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8F97C5282EA6337F00D0B785 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8F97C50B2EA6337D00D0B785 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F97C5402EA6403A00D0B785 /* TimerEditView.swift in Sources */,
+				8F97C53E2EA6402400D0B785 /* TimerSequenceItem.swift in Sources */,
+				8F97C5152EA6337D00D0B785 /* ContentView.swift in Sources */,
+				8F97C5132EA6337D00D0B785 /* MyTimerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8F97C51C2EA6337F00D0B785 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F97C5252EA6337F00D0B785 /* MyTimerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8F97C5262EA6337F00D0B785 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F97C5312EA6337F00D0B785 /* MyTimerUITestsLaunchTests.swift in Sources */,
+				8F97C52F2EA6337F00D0B785 /* MyTimerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8F97C5222EA6337F00D0B785 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8F97C50E2EA6337D00D0B785 /* MyTimer */;
+			targetProxy = 8F97C5212EA6337F00D0B785 /* PBXContainerItemProxy */;
+		};
+		8F97C52C2EA6337F00D0B785 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8F97C50E2EA6337D00D0B785 /* MyTimer */;
+			targetProxy = 8F97C52B2EA6337F00D0B785 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		8F97C5322EA6337F00D0B785 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8F97C5332EA6337F00D0B785 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		8F97C5352EA6337F00D0B785 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MyTimer/MyTimer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MyTimer/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = KeiH.MyTimer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8F97C5362EA6337F00D0B785 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MyTimer/MyTimer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MyTimer/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = KeiH.MyTimer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8F97C5382EA6337F00D0B785 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = KeiH.MyTimerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyTimer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MyTimer";
+			};
+			name = Debug;
+		};
+		8F97C5392EA6337F00D0B785 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = KeiH.MyTimerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyTimer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MyTimer";
+			};
+			name = Release;
+		};
+		8F97C53B2EA6337F00D0B785 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = KeiH.MyTimerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = MyTimer;
+			};
+			name = Debug;
+		};
+		8F97C53C2EA6337F00D0B785 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = KeiH.MyTimerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = MyTimer;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8F97C50A2EA6337D00D0B785 /* Build configuration list for PBXProject "MyTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F97C5322EA6337F00D0B785 /* Debug */,
+				8F97C5332EA6337F00D0B785 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8F97C5342EA6337F00D0B785 /* Build configuration list for PBXNativeTarget "MyTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F97C5352EA6337F00D0B785 /* Debug */,
+				8F97C5362EA6337F00D0B785 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8F97C5372EA6337F00D0B785 /* Build configuration list for PBXNativeTarget "MyTimerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F97C5382EA6337F00D0B785 /* Debug */,
+				8F97C5392EA6337F00D0B785 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8F97C53A2EA6337F00D0B785 /* Build configuration list for PBXNativeTarget "MyTimerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F97C53B2EA6337F00D0B785 /* Debug */,
+				8F97C53C2EA6337F00D0B785 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8F97C5072EA6337D00D0B785 /* Project object */;
+}

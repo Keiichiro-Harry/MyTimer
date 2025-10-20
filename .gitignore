@@ -1,0 +1,33 @@
+#--------------------------------------#
+# Swift, Xcode, macOS                  #
+#--------------------------------------#
+
+## macOS システムファイル
+.DS_Store
+.AppleDouble
+.LSOverride
+.Trashes
+._*
+
+## Xcode プロジェクトファイル (ユーザー固有の設定)
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+## Xcode ビルドファイル (コンパイル後の中間・最終ファイル)
+DerivedData/
+Build/
+*.[oa]
+
+## Swift Package Manager (SPM)
+.build/
+Packages/
+*.resolved
+
+## CocoaPods (もし使用する場合)
+Pods/
+
+## その他
+*.profraw
+*.swp
+*~
