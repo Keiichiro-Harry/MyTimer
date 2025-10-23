@@ -16,6 +16,8 @@
 		8F97C5312EA6337F00D0B785 /* MyTimerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5302EA6337F00D0B785 /* MyTimerUITestsLaunchTests.swift */; };
 		8F97C53E2EA6402400D0B785 /* TimerSequenceItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C53D2EA6402400D0B785 /* TimerSequenceItem.swift */; };
 		8F97C5402EA6403A00D0B785 /* TimerEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C53F2EA6403A00D0B785 /* TimerEditView.swift */; };
+		8F97C5582EA99B8B00D0B785 /* ScheduleMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5572EA99B8B00D0B785 /* ScheduleMode.swift */; };
+		8F97C55A2EA99B9E00D0B785 /* Collection+SafeSubscript.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5592EA99B9E00D0B785 /* Collection+SafeSubscript.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -49,6 +51,8 @@
 		8F97C5302EA6337F00D0B785 /* MyTimerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyTimerUITestsLaunchTests.swift; sourceTree = "<group>"; };
 		8F97C53D2EA6402400D0B785 /* TimerSequenceItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerSequenceItem.swift; sourceTree = "<group>"; };
 		8F97C53F2EA6403A00D0B785 /* TimerEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerEditView.swift; sourceTree = "<group>"; };
+		8F97C5572EA99B8B00D0B785 /* ScheduleMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ScheduleMode.swift; path = ../../../../../.Trash/MyTimer/MyTimer/ScheduleMode.swift; sourceTree = "<group>"; };
+		8F97C5592EA99B9E00D0B785 /* Collection+SafeSubscript.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Collection+SafeSubscript.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -99,13 +103,15 @@
 		8F97C5112EA6337D00D0B785 /* MyTimer */ = {
 			isa = PBXGroup;
 			children = (
-				8F97C5122EA6337D00D0B785 /* MyTimerApp.swift */,
+				8F97C5562EA99B4F00D0B785 /* Views */,
 				8F97C5142EA6337D00D0B785 /* ContentView.swift */,
+				8F97C53F2EA6403A00D0B785 /* TimerEditView.swift */,
+				8F97C5552EA99B4300D0B785 /* Utilities */,
+				8F97C5542EA99B3A00D0B785 /* Models */,
+				8F97C5122EA6337D00D0B785 /* MyTimerApp.swift */,
 				8F97C5162EA6337F00D0B785 /* Assets.xcassets */,
 				8F97C51B2EA6337F00D0B785 /* MyTimer.entitlements */,
 				8F97C5182EA6337F00D0B785 /* Preview Content */,
-				8F97C53D2EA6402400D0B785 /* TimerSequenceItem.swift */,
-				8F97C53F2EA6403A00D0B785 /* TimerEditView.swift */,
 			);
 			path = MyTimer;
 			sourceTree = "<group>";
@@ -133,6 +139,30 @@
 				8F97C5302EA6337F00D0B785 /* MyTimerUITestsLaunchTests.swift */,
 			);
 			path = MyTimerUITests;
+			sourceTree = "<group>";
+		};
+		8F97C5542EA99B3A00D0B785 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8F97C53D2EA6402400D0B785 /* TimerSequenceItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8F97C5552EA99B4300D0B785 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				8F97C5572EA99B8B00D0B785 /* ScheduleMode.swift */,
+				8F97C5592EA99B9E00D0B785 /* Collection+SafeSubscript.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		8F97C5562EA99B4F00D0B785 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -266,8 +296,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				8F97C5402EA6403A00D0B785 /* TimerEditView.swift in Sources */,
+				8F97C5582EA99B8B00D0B785 /* ScheduleMode.swift in Sources */,
 				8F97C53E2EA6402400D0B785 /* TimerSequenceItem.swift in Sources */,
 				8F97C5152EA6337D00D0B785 /* ContentView.swift in Sources */,
+				8F97C55A2EA99B9E00D0B785 /* Collection+SafeSubscript.swift in Sources */,
 				8F97C5132EA6337D00D0B785 /* MyTimerApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
