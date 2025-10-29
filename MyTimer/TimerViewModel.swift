@@ -1,11 +1,21 @@
 import SwiftUI
 import Combine
 import AppKit
+<<<<<<< HEAD
+=======
+import AVFoundation
+>>>>>>> 1c9df64 (feature: mini-window)
 
 // ScheduleMode と TimerSequenceItem, TimerTemplate の定義は別ファイルにある前提
 
 @MainActor // UI更新をメインスレッドで行うことを保証
 class TimerViewModel: ObservableObject {
+<<<<<<< HEAD
+=======
+    
+    // --- Sound Player ---
+    private var audioPlayer: AVAudioPlayer?
+>>>>>>> 1c9df64 (feature: mini-window)
 
     // --- Published Properties ---
     @Published var sequence: [TimerSequenceItem] = [
@@ -202,9 +212,32 @@ class TimerViewModel: ObservableObject {
     private func updateRunningTimerState() {
         guard isRunning else { return }; guard var targetEndTime = currentItemEndTime else { resetTimer(); return } // ★ self. 不要
         var didAdvance = false
+<<<<<<< HEAD
         while currentTime > targetEndTime { let nextIndex = currentIndex + 1
             if nextIndex < sequence.count { let duration = sequence[nextIndex].duration; let newTarget = targetEndTime.addingTimeInterval(duration); currentIndex = nextIndex; targetEndTime = newTarget; self.currentItemEndTime = newTarget; didAdvance = true }
             else { resetTimerInternal(clearLoadedId: true); updateProjectedEndTimes(); return } // ★ self. 不要
+=======
+        while currentTime > targetEndTime { 
+            // タイマーが終了したので音を鳴らす
+            playTimerSound()
+            
+            let nextIndex = currentIndex + 1
+            if nextIndex < sequence.count { 
+                let duration = sequence[nextIndex].duration
+                let newTarget = targetEndTime.addingTimeInterval(duration)
+                currentIndex = nextIndex
+                targetEndTime = newTarget
+                self.currentItemEndTime = newTarget
+                didAdvance = true
+            }
+            else { 
+                // 全てのタイマーが終了したので音を鳴らす
+                playTimerSound()
+                resetTimerInternal(clearLoadedId: true)
+                updateProjectedEndTimes()
+                return
+            }
+>>>>>>> 1c9df64 (feature: mini-window)
         }
         self.remainingTime = max(0, targetEndTime.timeIntervalSince(currentTime))
         if didAdvance { let fullDuration = sequence[safe: currentIndex]?.duration ?? 0 // ★ self 不要
@@ -380,5 +413,42 @@ class TimerViewModel: ObservableObject {
     }
      func calculateMidSequenceStart() -> (index: Int, name: String, itemEndTime: Date)? {
           guard scheduleMode == .end, let calculatedStart = calculatedScheduledStartTime, calculatedStart <= currentTime else { return nil }; let now = currentTime; let timeLeft = targetTime.timeIntervalSince(now); guard timeLeft > 0 else { return nil }; let timeToSkip = totalSequenceDuration - timeLeft; let (index, remaining) = findMidpoint(skip: timeToSkip); guard index < sequence.count else { return nil }; let itemName = sequence[index].name; let itemEndTime = now.addingTimeInterval(remaining); return (index, itemName, itemEndTime) // ★ self 不要
+     }
+     
+     // --- Sound Functions ---
+     private func playTimerSound() {
+         // バンドル内の Submerge 音源を優先して再生
+         // 例: Submerge.aiff または Submerge.caf を Copy Bundle Resources に追加しておくこと
+         let candidates: [(name: String, ext: String)] = [
+             ("itemget", "aiff"),
+             ("itemget", "caf"),
+             ("itemget", "wav"),
+             ("itemget", "mp3")
+         ]
+         
+         var played = false
+         for (name, ext) in candidates {
+             if let url = Bundle.main.url(forResource: name, withExtension: ext) {
+                 do {
+                     // 同時再生の必要がなければ単一インスタンスを再利用
+                     self.audioPlayer = try AVAudioPlayer(contentsOf: url)
+                     self.audioPlayer?.prepareToPlay()
+                     self.audioPlayer?.play()
+                     played = true
+                     break
+                 } catch {
+                     print("Failed to init AVAudioPlayer for \(name).\(ext): \(error)")
+                 }
+             }
+         }
+         
+         if !played {
+             // フォールバック: システムのビープ音
+             NSSound.beep()
+             // 旧ロジックの Grass を試す（多くの環境でヒットしない可能性あり）
+             if let sound = NSSound(named: "Grass") {
+                 sound.play()
+             }
+         }
      }
 }
