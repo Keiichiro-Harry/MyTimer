@@ -19,6 +19,10 @@
 		8F97C5582EA99B8B00D0B785 /* ScheduleMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5572EA99B8B00D0B785 /* ScheduleMode.swift */; };
 		8F97C55A2EA99B9E00D0B785 /* Collection+SafeSubscript.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5592EA99B9E00D0B785 /* Collection+SafeSubscript.swift */; };
 		8F97C55C2EAAC81000D0B785 /* TimerTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C55B2EAAC81000D0B785 /* TimerTemplate.swift */; };
+		8F97C5602EB1784F00D0B785 /* TimerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C55F2EB1784F00D0B785 /* TimerViewModel.swift */; };
+		8F97C5622EB1787900D0B785 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5612EB1787900D0B785 /* MenuBarView.swift */; };
+		8F97C5642EB17FF300D0B785 /* WindowAccessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5632EB17FF300D0B785 /* WindowAccessor.swift */; };
+		8F97C5662EB1800E00D0B785 /* MiniTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5652EB1800E00D0B785 /* MiniTimerView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -55,6 +59,10 @@
 		8F97C5572EA99B8B00D0B785 /* ScheduleMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ScheduleMode.swift; path = ../../../../../.Trash/MyTimer/MyTimer/ScheduleMode.swift; sourceTree = "<group>"; };
 		8F97C5592EA99B9E00D0B785 /* Collection+SafeSubscript.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Collection+SafeSubscript.swift"; sourceTree = "<group>"; };
 		8F97C55B2EAAC81000D0B785 /* TimerTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerTemplate.swift; sourceTree = "<group>"; };
+		8F97C55F2EB1784F00D0B785 /* TimerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerViewModel.swift; sourceTree = "<group>"; };
+		8F97C5612EB1787900D0B785 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		8F97C5632EB17FF300D0B785 /* WindowAccessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowAccessor.swift; sourceTree = "<group>"; };
+		8F97C5652EB1800E00D0B785 /* MiniTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniTimerView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -105,7 +113,6 @@
 		8F97C5112EA6337D00D0B785 /* MyTimer */ = {
 			isa = PBXGroup;
 			children = (
-				8F97C5562EA99B4F00D0B785 /* Views */,
 				8F97C5142EA6337D00D0B785 /* ContentView.swift */,
 				8F97C53F2EA6403A00D0B785 /* TimerEditView.swift */,
 				8F97C5552EA99B4300D0B785 /* Utilities */,
@@ -114,6 +121,10 @@
 				8F97C5162EA6337F00D0B785 /* Assets.xcassets */,
 				8F97C51B2EA6337F00D0B785 /* MyTimer.entitlements */,
 				8F97C5182EA6337F00D0B785 /* Preview Content */,
+				8F97C55F2EB1784F00D0B785 /* TimerViewModel.swift */,
+				8F97C5612EB1787900D0B785 /* MenuBarView.swift */,
+				8F97C5632EB17FF300D0B785 /* WindowAccessor.swift */,
+				8F97C5652EB1800E00D0B785 /* MiniTimerView.swift */,
 			);
 			path = MyTimer;
 			sourceTree = "<group>";
@@ -159,13 +170,6 @@
 				8F97C5592EA99B9E00D0B785 /* Collection+SafeSubscript.swift */,
 			);
 			path = Utilities;
-			sourceTree = "<group>";
-		};
-		8F97C5562EA99B4F00D0B785 /* Views */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -298,12 +302,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8F97C5622EB1787900D0B785 /* MenuBarView.swift in Sources */,
 				8F97C5402EA6403A00D0B785 /* TimerEditView.swift in Sources */,
+				8F97C5642EB17FF300D0B785 /* WindowAccessor.swift in Sources */,
 				8F97C5582EA99B8B00D0B785 /* ScheduleMode.swift in Sources */,
 				8F97C55C2EAAC81000D0B785 /* TimerTemplate.swift in Sources */,
 				8F97C53E2EA6402400D0B785 /* TimerSequenceItem.swift in Sources */,
+				8F97C5602EB1784F00D0B785 /* TimerViewModel.swift in Sources */,
 				8F97C5152EA6337D00D0B785 /* ContentView.swift in Sources */,
 				8F97C55A2EA99B9E00D0B785 /* Collection+SafeSubscript.swift in Sources */,
+				8F97C5662EB1800E00D0B785 /* MiniTimerView.swift in Sources */,
 				8F97C5132EA6337D00D0B785 /* MyTimerApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
