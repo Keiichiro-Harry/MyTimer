@@ -1,21 +1,14 @@
 import SwiftUI
 import Combine
 import AppKit
-<<<<<<< HEAD
-=======
 import AVFoundation
->>>>>>> 1c9df64 (feature: mini-window)
 
 // ScheduleMode と TimerSequenceItem, TimerTemplate の定義は別ファイルにある前提
 
 @MainActor // UI更新をメインスレッドで行うことを保証
 class TimerViewModel: ObservableObject {
-<<<<<<< HEAD
-=======
-    
     // --- Sound Player ---
     private var audioPlayer: AVAudioPlayer?
->>>>>>> 1c9df64 (feature: mini-window)
 
     // --- Published Properties ---
     @Published var sequence: [TimerSequenceItem] = [
@@ -212,17 +205,12 @@ class TimerViewModel: ObservableObject {
     private func updateRunningTimerState() {
         guard isRunning else { return }; guard var targetEndTime = currentItemEndTime else { resetTimer(); return } // ★ self. 不要
         var didAdvance = false
-<<<<<<< HEAD
-        while currentTime > targetEndTime { let nextIndex = currentIndex + 1
-            if nextIndex < sequence.count { let duration = sequence[nextIndex].duration; let newTarget = targetEndTime.addingTimeInterval(duration); currentIndex = nextIndex; targetEndTime = newTarget; self.currentItemEndTime = newTarget; didAdvance = true }
-            else { resetTimerInternal(clearLoadedId: true); updateProjectedEndTimes(); return } // ★ self. 不要
-=======
-        while currentTime > targetEndTime { 
+        while currentTime > targetEndTime {
             // タイマーが終了したので音を鳴らす
             playTimerSound()
             
             let nextIndex = currentIndex + 1
-            if nextIndex < sequence.count { 
+            if nextIndex < sequence.count {
                 let duration = sequence[nextIndex].duration
                 let newTarget = targetEndTime.addingTimeInterval(duration)
                 currentIndex = nextIndex
@@ -230,14 +218,13 @@ class TimerViewModel: ObservableObject {
                 self.currentItemEndTime = newTarget
                 didAdvance = true
             }
-            else { 
+            else {
                 // 全てのタイマーが終了したので音を鳴らす
                 playTimerSound()
                 resetTimerInternal(clearLoadedId: true)
                 updateProjectedEndTimes()
                 return
             }
->>>>>>> 1c9df64 (feature: mini-window)
         }
         self.remainingTime = max(0, targetEndTime.timeIntervalSince(currentTime))
         if didAdvance { let fullDuration = sequence[safe: currentIndex]?.duration ?? 0 // ★ self 不要

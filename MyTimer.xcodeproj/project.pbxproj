@@ -23,10 +23,7 @@
 		8F97C5622EB1787900D0B785 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5612EB1787900D0B785 /* MenuBarView.swift */; };
 		8F97C5642EB17FF300D0B785 /* WindowAccessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5632EB17FF300D0B785 /* WindowAccessor.swift */; };
 		8F97C5662EB1800E00D0B785 /* MiniTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F97C5652EB1800E00D0B785 /* MiniTimerView.swift */; };
-<<<<<<< HEAD
-=======
-		8FDE9A682F27E59000017DBE /* itemget.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 8FDE9A672F27E59000017DBE /* itemget.mp3 */; };
->>>>>>> 1c9df64 (feature: mini-window)
+		8FDE9A6A2F27F74A00017DBE /* itemget.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 8FDE9A692F27F74A00017DBE /* itemget.mp3 */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -67,10 +64,7 @@
 		8F97C5612EB1787900D0B785 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
 		8F97C5632EB17FF300D0B785 /* WindowAccessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowAccessor.swift; sourceTree = "<group>"; };
 		8F97C5652EB1800E00D0B785 /* MiniTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniTimerView.swift; sourceTree = "<group>"; };
-<<<<<<< HEAD
-=======
-		8FDE9A672F27E59000017DBE /* itemget.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = itemget.mp3; sourceTree = "<group>"; };
->>>>>>> 1c9df64 (feature: mini-window)
+		8FDE9A692F27F74A00017DBE /* itemget.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = itemget.mp3; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -101,7 +95,7 @@
 		8F97C5062EA6337D00D0B785 = {
 			isa = PBXGroup;
 			children = (
-				8FDE9A672F27E59000017DBE /* itemget.mp3 */,
+				8FDE9A692F27F74A00017DBE /* itemget.mp3 */,
 				8F97C5112EA6337D00D0B785 /* MyTimer */,
 				8F97C5232EA6337F00D0B785 /* MyTimerTests */,
 				8F97C52D2EA6337F00D0B785 /* MyTimerUITests */,
@@ -285,7 +279,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8FDE9A682F27E59000017DBE /* itemget.mp3 in Resources */,
+				8FDE9A6A2F27F74A00017DBE /* itemget.mp3 in Resources */,
 				8F97C51A2EA6337F00D0B785 /* Preview Assets.xcassets in Resources */,
 				8F97C5172EA6337F00D0B785 /* Assets.xcassets in Resources */,
 			);
